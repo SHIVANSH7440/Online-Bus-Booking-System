@@ -1,0 +1,27 @@
+from tkinter import *
+root=Tk()
+root.title("Online Bokking System")
+root.configure(bg="misty rose")
+h, w = root.winfo_screenheight(), root.winfo_screenwidth()
+root.geometry('%dx%d+0+0' % (w, h))
+img=PhotoImage(file='bus32.png')
+Label(root,image=img,bg='misty rose').grid(row=0,column=2,pady=30,columnspan=300)
+Label(root,text='ONLINE BOOKING SYSTEM',font='Ubuntu 25 bold',fg='brown4',bg='tan1',relief='raised').grid(row=2,column=2,ipadx=10,columnspan=300)
+Label(root,text='',bg='misty rose').grid(row=3,column=0,pady=20,padx=160)
+Label(root,text='Enter Journey Details',bg='misty rose',fg='green',font='DejaVu_Sans 14 bold').grid(row=3,column=2,columnspan=300)
+Label(root,text='TO:',bg='misty rose',font='DejaVu_Sans 12 bold',fg='green').grid(row=4,column=1)
+to=Entry(root)
+to.grid(row=4,column=2,padx=10)
+Label(root,text='FROM:',bg='misty rose',font='DejaVu_Sans 12 bold',fg='red').grid(row=4,column=3)
+fm=Entry(root)
+fm.grid(row=4,column=4,padx=10)
+Label(root,text='JOURNEY DATE:',bg='misty rose',font='DejaVu_Sans 12 bold',fg='BLACK').grid(row=4,column=5)
+jd=Entry(root)
+jd.grid(row=4,column=6,padx=10)
+#def show():
+    
+Button(root,text='SHOW BUS', font='DejaVu_Sans 12 bold',fg='blue4',bg='dodger blue',relief='raised').grid(row=4,column=7,padx=10)
+himg=PhotoImage(file='home.png')
+Button(root,image=himg,relief='raised').grid(row=4,column=8,padx=20)
+
+root.mainloop()
