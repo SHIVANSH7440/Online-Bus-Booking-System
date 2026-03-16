@@ -61,7 +61,7 @@ The system uses MySQL tables to store information such as:
 **1️. Clone the repository**
 
 git clone
-https://github.com/your-username/online-bus-booking-system.git\
+https://github.com/SHIVANSH7440/online-bus-booking-system.git\
 cd online-bus-booking-system
 
 **2️. Install dependencies**
